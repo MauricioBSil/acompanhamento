@@ -1,0 +1,105 @@
+body{
+    background-color: #254b70;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-menu{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.nav-menu li{
+    margin-bottom: 10px;
+}
+.nav-menu a{
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 5px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+.sidebar{
+    display: inline-block;
+    background-color: #003366;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 150px;
+    color:white;
+    flex-direction: column;
+    padding: 30px 20px;
+    align-items: center;
+    overflow: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+.nav-menu a:hover{
+    background-color: rgba(0, 0, 0, 0.418);
+    padding-left: 20px;
+}
+a li{
+    text-decoration: none;
+}
+.theme-btn{
+    background: none;
+    border: 1px solid white;
+    color: white;
+    padding: 10px;
+    width: 100px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.perfil{
+    width: 25%;
+    height: auto;
+    border-radius: 100%;
+    border: 2px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.profile-name{
+    font-size: 22px;
+    margin: 0 0 20px 0;
+    font-weight: 600;
+    text-align: left;
+}
+.content{
+    margin-left: 260px;
+    padding: 40px 60px;
+    min-height: 100vh;
+}
+.grid-opcoes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    font-size: 16px;
+}
+.opcoes-info{
+    padding: 20px;    
+}
+
+.opcoes-info p{
+    margin-top: 0;
+}
+body.modo-escuro{
+    background-color: rgb(44, 44, 44);
+    color: white;
+}
+body.modo-escuro .sidebar{
+    background-color: #050716;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+.modo-escuro .nav-menu a:hover{
+    background-color: rgba(255, 255, 255, 0.418);
+}

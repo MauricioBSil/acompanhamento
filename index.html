@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Acompanhamento Loja</title>
+</head>
+<body>
+    <nav class="sidebar">
+        <img class="perfil" src="img/perfil.jpg" alt="foto de perfil">
+        <h3 class="profile-name">John Doe</h3>
+        <ul class="nav-menu">
+            <li><a href="#">Página Inicial</a></li>
+            <li><a href="#">Financeiro</a></li>
+        </ul>
+        <button onclick="mudarTema()" class="theme-btn">Alternar Tema</button>
+    </nav>
+    <main class="content">
+        <section class="grid-opcoes">
+            <div class="opcao">Estoque
+                <div class="opcoes-info">
+                    <p>Info</p>
+                </div>
+                <button class="theme-btn">Ver Estoque</button>
+            </div>
+            
+            <div class="opcao">Financeiro
+                <div class="opcoes-info">
+                    <p>Info</p>
+                </div>
+                <button class="theme-btn">Financeiro</button>
+            </div>
+        </section>
+    </main>
+    <script>
+       function mudarTema() {
+          document.body.classList.toggle("modo-escuro");
+       }
+    </script>
+</body>
+</html>
